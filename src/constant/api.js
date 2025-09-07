@@ -1,0 +1,1 @@
+export const BASE_URL = "https://68b826bcb715405043274639.mockapi.io/api"
