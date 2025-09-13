@@ -1,12 +1,99 @@
-# React + Vite
+# 🏡 Real Estate Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern real estate web application built with [React](https://realestate-web-application.netlify.app/) and [Firebase](https://firebase.google.com/).  
+This app allows users to browse, search, and manage property listings with authentication and cloud database support.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User authentication (Sign Up / Login with Firebase Auth)
+- Property listings (Add / View )
+- Responsive design for all devices
+- Real-time updates with Firebase Firestore
+- Secure image storage with Firebase Storage
+
+
+## 📸 Demo
+
+Live Site: https://realestate-web-application.netlify.app/
+
+## 🛠️ Tech Stack
+
+- Frontend: React + Vite + Tailwind CSS
+
+- Backend/Database: Firebase Firestore
+
+- Auth: Firebase Authentication
+
+- Storage: Firebase Storage
+
+
+## ⚙️ Setup Instructions
+
+### 1. Clone the repository
+
+git clone https://github.com/Umeshnaudiyal/Real-estate-web-application.git
+cd real-estate-web-app
+
+## Install dependencies:
+
+npm install
+# or
+yarn install
+
+
+Start the development server:
+
+npm run dev
+# or
+yarn dev
+
+
+## Firebase Setup
+
+- Go to Firebase Console
+
+- Create a new Firebase project
+
+- Add a Web App to the project
+
+- Copy your Firebase config (apiKey, authDomain, etc.)
+
+- Enable the following services in Firebase Console:
+
+- Authentication → Enable Email/Password (and others if needed)
+
+- Firestore Database → Create a database in test or production mode
+
+- Storage → Enable storage for property images
+
+- Create a .env file in your project root and add:
+
+🚀 Deployment
+
+You can deploy your web application using platforms like:
+GitHub
+
+Netlify
+
+Vercel
+
+GitHub Pages
+GitHub
+
+Deploying to Netlify:
+
+Push your project to a GitHub repository.
+
+Log in to Netlify and select "New site from Git".
+
+Connect your GitHub repository.
+
+Set the build command to npm run build and the publish directory to dist/.
+
+Click "Deploy Site".
+
+## 🤝 Contributing
+
+Contributions are welcome! If you have suggestions or improvements, please fork the repository and submit a pull request.
