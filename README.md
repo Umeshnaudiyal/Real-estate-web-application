@@ -70,7 +70,7 @@ yarn dev
 
 - Create a .env file in your project root and add:
 
-🚀 Deployment
+## 🚀 Deployment
 
 You can deploy your web application using platforms like:
 GitHub
