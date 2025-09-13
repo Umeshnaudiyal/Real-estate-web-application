@@ -72,27 +72,27 @@ yarn dev
 
 ## 🚀 Deployment
 
-You can deploy your web application using platforms like:
-GitHub
+- You can deploy your web application using platforms like:
+  GitHub
 
-Netlify
+- Netlify
 
-Vercel
+- Vercel
 
-GitHub Pages
-GitHub
+- GitHub Pages
+  GitHub
 
-Deploying to Netlify:
+- Deploying to Netlify:
 
-Push your project to a GitHub repository.
+  Push your project to a GitHub repository.
 
-Log in to Netlify and select "New site from Git".
+  Log in to Netlify and select "New site from Git".
 
-Connect your GitHub repository.
+  Connect your GitHub repository.
 
-Set the build command to npm run build and the publish directory to dist/.
+- Set the build command to npm run build and the publish directory to dist/.
 
-Click "Deploy Site".
+  Click "Deploy Site".
 
 ## 🤝 Contributing
 
